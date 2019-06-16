@@ -14,3 +14,9 @@ Welcome to the fortune-commons wiki!
 * [Redis](https://github.com/landy8530/fortune-commons/wiki/Nosql-Redis)
 
 # Export组件
+
+# 操作指引
+* [多JDK版本安装说明（Windows）](https://github.com/landy8530/fortune-commons/wiki/Multiple-JDK-Version-in-Windows-System)
+* [Git操作说明](https://github.com/landy8530/fortune-commons/wiki/Git-Instruction)
+* [Idea基于Maven的多JDK版本配置指引](https://github.com/landy8530/fortune-commons/wiki/Maven-JDK-Profile)
+* [Maven多项目依赖下的版本控制指引](https://github.com/landy8530/fortune-commons/wiki/Maven-Version-Control)
